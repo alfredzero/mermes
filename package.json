@@ -1,0 +1,29 @@
+{
+  "name": "mermes",
+  "version": "0.1.0",
+  "description": "Hermes-agent recreation powered by @muse-code/sdk (Muse Session Protocol)",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "mermes": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "test": "npm run build && node --test --test-timeout=60000 \"dist/test/**/*.test.js\"",
+    "start": "node dist/cli.js"
+  },
+  "dependencies": {
+    "@muse-code/sdk": "1.4.28",
+    "ink": "^8.0.0",
+    "react": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "@types/react": "^19.3.3",
+    "ink-testing-library": "^4.0.0",
+    "typescript": "7.0.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
